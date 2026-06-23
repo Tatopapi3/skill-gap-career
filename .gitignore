@@ -1,0 +1,30 @@
+# Environment & secrets — never commit API keys
+.env
+.secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs & temp
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
